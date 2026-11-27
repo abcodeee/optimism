@@ -8341,6 +8341,7 @@ dependencies = [
  "kona-genesis",
  "kona-interop",
  "kona-sp1-client-utils",
+ "kona-sp1-elfs",
  "kona-sp1-host-utils",
  "kona-sp1-super-range-executor",
  "metrics",
